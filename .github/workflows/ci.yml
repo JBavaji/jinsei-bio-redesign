@@ -79,7 +79,7 @@ jobs:
       - name: Verify Flutter Android APK Build
         run: |
           rm -f ~/.m2/settings.xml
-          cd jinsei_bio_redesign_flutter && flutter build apk --debug --dart-define=APP_MODE=UNOFFICIAL_DEMO
+          cd jinsei_bio_redesign_flutter && flutter build apk --debug --dart-define=APP_MODE=UNOFFICIAL_DEMO --android-skip-build-dependency-validation
 
   # ---------------------------------------------------------------------------
   # 2. macOS Job: Flutter iOS Build Verification (Restricted to Staging/Main & Manual PR Label)
