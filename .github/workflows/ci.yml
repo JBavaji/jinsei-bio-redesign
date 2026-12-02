@@ -44,6 +44,7 @@ jobs:
       - name: Setup Flutter SDK
         uses: subosito/flutter-action@v2
         with:
+          flutter-version: '3.38.4'
           channel: 'stable'
           cache: true
 
@@ -79,7 +80,7 @@ jobs:
       - name: Verify Flutter Android APK Build
         run: |
           rm -f ~/.m2/settings.xml
-          cd jinsei_bio_redesign_flutter && flutter build apk --debug --dart-define=APP_MODE=UNOFFICIAL_DEMO --android-skip-build-dependency-validation
+          cd jinsei_bio_redesign_flutter && flutter build apk --debug --dart-define=APP_MODE=UNOFFICIAL_DEMO
 
   # ---------------------------------------------------------------------------
   # 2. macOS Job: Flutter iOS Build Verification (Restricted to Staging/Main & Manual PR Label)
@@ -102,6 +103,7 @@ jobs:
       - name: Setup Flutter SDK
         uses: subosito/flutter-action@v2
         with:
+          flutter-version: '3.38.4'
           channel: 'stable'
           cache: true
 
