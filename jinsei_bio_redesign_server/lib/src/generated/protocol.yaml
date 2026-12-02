@@ -1,0 +1,40 @@
+b2b:
+  - getModalContent:
+  - submitSampleRequest:
+collaborations:
+  - getCollaborationsContent:
+  - submitCollaborationInquiry:
+health:
+  - ping:
+  - status:
+home:
+  - getHomeContent:
+  - createPillar:
+  - updatePillar:
+  - deletePillar:
+  - createExecutiveStat:
+  - updateExecutiveStat:
+  - deleteExecutiveStat:
+  - createProductVertical:
+  - updateProductVertical:
+  - deleteProductVertical:
+science:
+  - getScienceContent:
+  - getScienceSteps:
+  - getHeaderMetrics:
+  - getClinicalQa:
+  - createScienceStep:
+  - updateScienceStep:
+  - deleteScienceStep:
+  - createHeaderMetric:
+  - updateHeaderMetric:
+  - deleteHeaderMetric:
+solutions:
+  - getSolutionsContent:
+  - getSolutions:
+  - getSolutionsByCategory:
+  - getSolutionMetrics:
+team:
+  - getLeadershipContent:
+  - getTeamMembers:
+  - getTeamMembersByCategory:

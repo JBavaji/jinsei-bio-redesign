@@ -1,7 +1,7 @@
 name: jinsei_bio_redesign
 description: "Jinsei Bio Redesign — Premium Multi-Platform Flutter App (Web + Android + iOS)"
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.10.2+41
 
 resolution: workspace
 
@@ -13,6 +13,8 @@ dependencies:
   flutter:
     sdk: flutter
   flutter_localizations:
+    sdk: flutter
+  flutter_web_plugins:
     sdk: flutter
 
   # Serverpod Auto-Generated Client SDK
@@ -27,10 +29,17 @@ dependencies:
   # Routing
   go_router: ^13.1.0
 
+  # Storage & Persistence
+  shared_preferences: ^2.2.2
+  hive_ce: ^2.6.0
+  hive_ce_flutter: ^2.2.0
+
   # UI & Design Tokens (DESIGN.md)
   google_fonts: ^6.1.0
   flutter_animate: ^4.5.0
-  cupertino_icons: ^1.0.6
+  url_launcher: ^6.2.4
+  # Native Splash Screen
+  flutter_native_splash: ^2.4.1
 
 dev_dependencies:
   flutter_test:
@@ -50,7 +59,21 @@ flutter_launcher_icons:
   image_path: "assets/images/logo/official_brand_logo.png"
   min_sdk_android: 21
 
+flutter_native_splash:
+  color: "#121414"
+  image: "assets/images/logo/official_brand_logo.png"
+  color_dark: "#121414"
+  image_dark: "assets/images/logo/official_brand_logo.png"
+  android_12:
+    image: "assets/images/logo/official_brand_logo.png"
+    color: "#121414"
+    icon_background_color: "#121414"
+  web: true
+
 flutter:
   uses-material-design: true
   assets:
     - assets/images/logo/
+    - assets/config/
+    - assets/data/
+
